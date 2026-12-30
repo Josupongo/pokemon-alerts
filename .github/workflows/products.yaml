@@ -1,0 +1,26 @@
+# Catálogo de productos concretos.
+# - must: lista de condiciones; TODAS deben cumplirse. Dentro de cada una, "a|b" = a o b.
+# - exclude: palabras que descartan el resultado.
+# - max_price: tu precio máximo (sustituye a las reglas generales).
+# - langs: idiomas aceptados (opcional).
+# - deep: true => además se busca en todo internet cada deep_interval segundos.
+# - query: texto para la búsqueda profunda (si no, se usa name).
+products:
+  - name: "ETB Ascended Heroes"
+    must: ["elite trainer|entrenador", "ascended heroes|héroes ascendidos"]
+    exclude: ["funda", "sleeves"]
+    max_price: 130
+    langs: ["es", "en"]
+    deep: true
+    query: "pokemon elite trainer box ascended heroes"
+
+  - name: "UPC Charizard"
+    must: ["ultra premium", "charizard|charizard ex"]
+    max_price: 250
+    deep: true
+    query: "pokemon ultra premium collection charizard"
+
+  - name: "Pokémon 151 Booster Bundle"
+    must: ["151", "bundle"]
+    max_price: 55
+    deep: false
