@@ -72,7 +72,7 @@ search_queries:
 
 stores:
   - name: "Amazon.es"
-    enabled: true
+    enabled: false
     render: requests
     interval: 90
     search_url: "https://www.amazon.es/s?k={q}"
